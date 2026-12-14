@@ -1,0 +1,38 @@
+/* ===== Betterflow responsive fixes (appended to site CSS by tools/apply_css.py) ===== */
+
+/* Article/service grids: let the text column shrink so wide tables scroll inside it
+   instead of pushing the whole page sideways (all /insights pages on mobile). */
+.seo-body>article>*{min-width:0}
+.seo-table{max-width:100%;-webkit-overflow-scrolling:touch}
+
+/* List items with an inline link were split into flex columns
+   ("Status sync to CRM ... ( API integration )"). Keep the arrow as a marker, text flows normally. */
+.seo-body li{display:block;position:relative;padding-left:2rem}
+.seo-body li>span:first-child{position:absolute;left:0;top:1rem}
+
+/* Spacing between consecutive paragraphs in long-form sections */
+.seo-body p+p{margin-top:1rem}
+
+/* Photo label on Jane's card was white on a light photo background (invisible) */
+.expert-photo>span{color:var(--ink)}
+
+@media (max-width:900px){
+  /* Decorative blue circle in page heroes sat on top of the intro text */
+  .page-intro>*:not(.orbit){position:relative;z-index:1}
+  .page-intro .orbit-small{width:200px;height:200px;inset:auto -90px -90px auto;opacity:.55}
+}
+
+@media (max-width:600px){
+  /* Tables: fit the screen instead of a 520px-wide strip cut off at the edge */
+  .seo-table table{min-width:0;font-size:.86rem}
+  .seo-table th,.seo-table td{padding:.65rem .5rem}
+  .seo-table thead th{font-size:.66rem;letter-spacing:.04em}
+
+  /* Oversized headings in cards and quote blocks */
+  .industry-proof h2{font-size:clamp(1.55rem,7vw,2.05rem);line-height:1.12;letter-spacing:-.03em}
+  .industry-story h2{font-size:clamp(1.9rem,8.5vw,2.3rem);line-height:1.02}
+  .case-feature h2,.case-process h2{font-size:clamp(1.9rem,8.5vw,2.35rem);line-height:1.02}
+  .industry-card h3,.case-card h3{font-size:clamp(1.6rem,7.5vw,2rem)}
+  .step h3{font-size:clamp(1.7rem,8vw,2.1rem)}
+  .seo-body li{padding-left:1.6rem}
+}

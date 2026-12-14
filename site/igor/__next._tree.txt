@@ -1,3 +1,3 @@
-:HL["/_next/static/chunks/16k1rcendwkf-.css","style"]
+:HL["/_next/static/chunks/bf-bf2eb5201c.css","style"]
 :HL["/igor-bodrichenko.webp?v=2","image",{"fetchPriority":"high"}]
 0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"igor","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"8X_d2XT2fOBH7tn4UR8Zj"}
