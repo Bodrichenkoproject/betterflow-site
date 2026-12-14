@@ -1,0 +1,58 @@
+# Betterflow
+
+> Betterflow (betterflow.club) is a process optimisation, project delivery and AI automation practice run by Jane Bodrichenko and Igor Bodrichenko. Jane is a PMP-certified project and delivery manager and fractional COO for fintech, forex and CFD brokers, prop trading firms and iGaming operators. Igor is a full-stack developer and AI automation engineer. Together they audit and map business processes (BPMN), run launches and migrations, and build the automation, integrations and software that follow.
+
+Rate: $50 per hour for project management, delivery management and fractional COO work. Work is remote and worldwide, in English, Ukrainian and Russian. Many engagements in brokerage and iGaming are under NDA, so case studies are anonymised.
+
+## People
+- [Jane Bodrichenko](https://betterflow.club/jane-bodrichenko): PMP-certified project and delivery manager with 11+ years in fintech, forex brokerage, prop trading and iGaming. 200+ projects, $5M+ client revenue.
+- [Igor Bodrichenko](https://betterflow.club/igor): Full-stack developer and AI automation engineer with 12+ years of experience, 150+ Bubble applications and 60+ AI-powered products delivered.
+
+## Services
+- [Fractional COO for Fintech, Brokers and iGaming](https://betterflow.club/services/fractional-coo): Fractional COO for fintech, forex brokers, prop firms and iGaming operators at $50/hour: part-time operations leadership that closes priority initiatives.
+- [Business Process Audit Services](https://betterflow.club/services/business-process-audit): Business process audit services for growing companies. Identify bottlenecks, manual work, operational risks and the best opportunities for workflow automation.
+- [Business Process Optimisation Consulting](https://betterflow.club/services/business-process-optimisation): Business process optimisation consulting that improves efficiency, visibility and scalability. Redesign workflows before automating them.
+- [BPMN Process Mapping Services](https://betterflow.club/services/bpmn-process-mapping): Professional BPMN process mapping services. Create As-Is and To-Be process diagrams for optimisation, automation and software development projects.
+- [AI Workflow Automation Services](https://betterflow.club/services/ai-workflow-automation): AI workflow automation services for growing businesses. Automate repetitive tasks, documents, customer operations and internal workflows with AI agents.
+- [Custom Web Application Development](https://betterflow.club/services/custom-web-app-development): Custom web application development for business automation. Build internal tools, customer portals, SaaS platforms and AI-powered applications.
+- [Bubble and Low-Code Development Services](https://betterflow.club/services/no-code-low-code-development): Bubble development and low-code automation services for SaaS products, internal tools and business workflows. Build, improve or modernise your application.
+- [API Integration and Business Systems Automation](https://betterflow.club/services/api-system-integration): API integration and business systems automation services. Connect CRM, payments, databases, analytics and internal tools to eliminate manual data transfer.
+- [Business Intelligence and Reporting Automation](https://betterflow.club/services/business-intelligence-automation): Business intelligence and reporting automation services. Connect data sources, build dashboards, automate reports and add AI-powered business insights.
+- [CRM and Customer Lifecycle Automation](https://betterflow.club/services/crm-lifecycle-automation): CRM and customer lifecycle automation services. Improve lead routing, onboarding, communication, retention and reactivation with connected workflows.
+
+## Industries
+- [Forex and CFD Broker Operations and Project Management](https://betterflow.club/industries/forex-brokers): Project management and automation for forex and CFD brokers: white-label launches, CRM and back office, KYC, payments, IB programmes and reporting.
+- [Process Automation for Fintech and Trading Companies](https://betterflow.club/industries/fintech-trading): Fintech and trading process automation for prop firms, brokers and trading platforms. Automate customer lifecycle, payouts, risk, affiliates, CRM and BI.
+- [iGaming Project Management and Operations](https://betterflow.club/industries/igaming): Project management, operations and automation for iGaming operators: platform launches, player CRM, payments, KYC, affiliates and compliance workflows.
+- [Business Process Automation for Professional Services](https://betterflow.club/industries/professional-services): Process automation for consulting firms, agencies and professional services. Improve proposals, SOWs, onboarding, approvals, delivery and client reporting.
+- [Marketplace and Platform Automation Services](https://betterflow.club/industries/marketplaces): Automation and custom development for marketplaces and digital platforms. Build onboarding, search, AI matching, booking, payments and administration workflows.
+- [Education and Childcare Process Automation](https://betterflow.club/industries/education-childcare): AI and workflow automation for education, tutoring and childcare providers. Automate assessment, documentation, scheduling, reporting and communication.
+- [AI Automation for Experts, Coaches and Consultants](https://betterflow.club/industries/experts-coaches): AI automation for experts, coaches and consultants. Automate lead qualification, booking, client onboarding, personalised recommendations and delivery.
+- [AI Workflow Automation for Social Media and Content Teams](https://betterflow.club/industries/content-businesses): AI automation for social media experts, creators and content agencies. Improve research, content planning, approvals, repurposing, publishing and reporting.
+
+## Guides
+- [How to Start a Prop Firm: Operations and Technology Checklist](https://betterflow.club/insights/how-to-start-a-prop-firm): How to start a prop trading firm: business model, white-label vs custom platform, KYC, payouts, risk rules and a launch checklist from a fintech PM.
+- [iGaming CRM: How to Choose, Implement and Migrate Without Losing Players](https://betterflow.club/insights/igaming-crm-player-lifecycle): How to choose, implement and migrate an iGaming CRM: vendor checklist, player lifecycle design, responsible gambling suppressions and project steps.
+- [KYC Automation for Brokers, Prop Firms and iGaming Operators](https://betterflow.club/insights/kyc-automation): How to automate KYC onboarding without losing control: document and identity checks, risk-based review, manual queues, audit trail and the metrics to track.
+- [White-Label Forex Broker Launch: A Project Plan](https://betterflow.club/insights/white-label-forex-broker-launch-plan): A project plan for launching a white-label forex broker: workstreams, vendors, CRM and back office, KYC, payments, IB programme, testing and go-live.
+- [How to Identify Business Processes Ready for Automation](https://betterflow.club/insights/business-processes-ready-for-automation): How to tell which business processes are ready for automation: 6 readiness signals, a scoring table, step-by-step method and the mistakes to avoid first.
+- [Business Process Automation: A Practical Guide for Growing Companies](https://betterflow.club/insights/business-process-automation-guide): Business process automation explained: what it is, examples, tool types, how to implement it step by step and mistakes to avoid.
+- [As-Is vs To-Be Process Mapping: What They Are and How to Do Both](https://betterflow.club/insights/as-is-vs-to-be-process-mapping): As-Is vs To-Be process mapping explained: what each model shows, how to map both step by step, a comparison table, common mistakes and a worked example.
+- [AI Workflow Automation: Use Cases That Work and How to Start](https://betterflow.club/insights/ai-workflow-automation-use-cases): AI workflow automation use cases that work: documents, triage, reporting, CRM. How to pick one, build it safely and keep people in control.
+- [BPMN Process Mapping for Automation: From Diagram to Working System](https://betterflow.club/insights/bpmn-process-mapping-for-automation): How to use BPMN process mapping for automation: key elements, how detailed to go, a step-by-step method and mistakes that break builds.
+- [How to Automate Client Onboarding Without Losing the Personal Experience](https://betterflow.club/insights/automate-client-onboarding): How to automate client onboarding step by step: what to automate, what to keep personal, a tool comparison, data protection basics and mistakes to avoid.
+- [How to Build a Reliable AI Agent for Business Operations](https://betterflow.club/insights/build-reliable-ai-agent): How to build a reliable AI agent for business operations: when an agent fits, the architecture, guardrails, testing and monitoring, and mistakes to avoid.
+- [API Integration for Business Automation: A Practical Guide](https://betterflow.club/insights/api-integration-business-automation): API integration for business automation explained: integration patterns, security, idempotency, error handling, a step-by-step method and mistakes to avoid.
+- [Custom Software vs Bubble and Low-Code: How to Choose](https://betterflow.club/insights/custom-software-vs-bubble-low-code): Custom software vs Bubble and low-code: a comparison of speed, cost, scale, control and risks, with a decision method and signs it is time to migrate.
+
+## Case studies
+- [55% fewer escalations in iGaming and forex operations](https://betterflow.club/case-studies/igaming-forex-operations-escalations): iGaming and forex platforms with affiliate and retention systems were losing time to escalations and manual reporting. Clear ownership and structured delivery workflows cut escalations by up to 55%.
+- [40% faster decisions across 4–6 crypto and Web3 product lines](https://betterflow.club/case-studies/crypto-web3-multi-product-delivery): A crypto and Web3 business ran 4–6 product lines with competing priorities. A shared roadmap and agile delivery cadence made decisions 40% faster and lifted development velocity by 25%.
+- [$700K+ fintech and SaaS budgets delivered with zero overrun](https://betterflow.club/case-studies/fintech-saas-budget-zero-overrun): Full-cycle delivery of fintech and SaaS platforms with project budgets above $700K, managed with zero overrun and 50% less miscommunication between business and engineering.
+- [Scaling operations from 15 to 50+ people](https://betterflow.club/case-studies/scaling-operations-15-to-50-people): As a COO-level operations lead, Jane built the organisational plan and operating processes for a company growing from 15 to 50+ people, cutting onboarding time by 40% and improving team retention by 35%.
+- [Client LTV up 40% with retention-focused automation](https://betterflow.club/case-studies/ai-retention-automation-ltv): Retention-focused workflow automation and AI-enhanced customer journeys lifted client lifetime value by 40% and conversion rates by up to 35%.
+
+## Optional
+- [Case studies](https://betterflow.club/case-studies): anonymised projects in prop trading BI, marketplace AI matching, professional services SOW workflows and education AI documentation
+- [Free automation check](https://betterflow.club/automation-check): 7-question assessment of automation potential
+- [Contact](https://betterflow.club/contact): email janewillhandle@gmail.com
