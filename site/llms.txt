@@ -31,6 +31,7 @@ Rate: $50 per hour for project management, delivery management and fractional CO
 - [AI Workflow Automation for Social Media and Content Teams](https://betterflow.club/industries/content-businesses): AI automation for social media experts, creators and content agencies. Improve research, content planning, approvals, repurposing, publishing and reporting.
 
 ## Guides
+- [What to Look for When Hiring a Project Manager to Launch a Forex Broker or Prop Firm](https://betterflow.club/insights/hiring-project-manager-broker-prop-firm-launch): What to look for when hiring a project manager to launch a forex broker or prop firm: the stack, critical path, payouts, interview questions and red flags.
 - [What to Look for When Hiring an iGaming Project Manager](https://betterflow.club/insights/hiring-igaming-project-manager): What to look for when hiring an iGaming project manager: domain knowledge, compliance planning, payments, vendor management, interview questions and red flags.
 - [How to Start a Prop Firm: Operations and Technology Checklist](https://betterflow.club/insights/how-to-start-a-prop-firm): How to start a prop trading firm: business model, white-label vs custom platform, KYC, payouts, risk rules and a launch checklist from a fintech PM.
 - [iGaming CRM: How to Choose, Implement and Migrate Without Losing Players](https://betterflow.club/insights/igaming-crm-player-lifecycle): How to choose, implement and migrate an iGaming CRM: vendor checklist, player lifecycle design, responsible gambling suppressions and project steps.
