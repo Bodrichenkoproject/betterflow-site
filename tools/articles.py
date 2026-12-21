@@ -270,3 +270,6 @@ ARTICLES = {
     final_h='Not sure how many hours<br/><em>you need?</em>',
     final_p="Tell us what you're building. You'll get an honest estimate before any work starts."),
 }
+
+from new_articles import NEW as _NEW
+ARTICLES.update(_NEW)
