@@ -273,3 +273,5 @@ ARTICLES = {
 
 from new_articles import NEW as _NEW
 ARTICLES.update(_NEW)
+from new_articles2 import NEW2 as _NEW2
+ARTICLES.update(_NEW2)
