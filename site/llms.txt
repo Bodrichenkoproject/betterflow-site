@@ -31,6 +31,7 @@ Rate: $50 per hour for project management, delivery management and fractional CO
 - [AI Workflow Automation for Social Media and Content Teams](https://betterflow.club/industries/content-businesses): AI automation for social media experts, creators and content agencies. Improve research, content planning, approvals, repurposing, publishing and reporting.
 
 ## Guides
+- [Process Audit Before Scaling: A Checklist for 2027 Planning](https://betterflow.club/insights/process-audit-before-scaling): A practical process audit checklist for founders planning 2027: what to map, what to measure and how to spot the bottlenecks that will break when the team or volume grows.
 - [How I Take Over a Project That's Already Late: The First 10 Days](https://betterflow.club/insights/take-over-late-project): What an experienced project manager does in the first ten days on a delayed project: collecting facts, finding the real critical path, cutting scope and resetting expectations.
 - [Why Prop Firms Shut Down, and How to Launch One That Lasts](https://betterflow.club/insights/why-prop-firms-shut-down): Why so many prop trading firms closed since 2024, from platform dependency to payout cash flow, and what to build into a prop firm launch plan so yours survives.
 - [How Much Does a Fractional Project Manager Cost? Pricing Models Explained](https://betterflow.club/insights/fractional-project-manager-cost): How fractional project managers charge: hourly, monthly retainer or fixed fee, what drives the price, and why the cheapest hourly rate often costs more. Rate: $50/hour.
